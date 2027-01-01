@@ -9,13 +9,13 @@
 
 Reviewer is an agentic development environment for engineers who deeply care about the quality of their work.
 
-[![Latest release](https://img.shields.io/github/v/release/Darna-Digital/reviewer?style=flat-square&label=release&color=111)](https://github.com/Darna-Digital/reviewer/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Darna-Digital/reviewer/total?style=flat-square&color=111)](https://github.com/Darna-Digital/reviewer/releases)
-[![Release build](https://img.shields.io/github/actions/workflow/status/Darna-Digital/reviewer/release.yml?branch=main&style=flat-square&label=build)](https://github.com/Darna-Digital/reviewer/actions/workflows/release.yml)
+[![Latest release](https://img.shields.io/github/v/release/Deliberate-Machines/reviewer?style=flat-square&label=release&color=111)](https://github.com/Deliberate-Machines/reviewer/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Deliberate-Machines/reviewer/total?style=flat-square&color=111)](https://github.com/Deliberate-Machines/reviewer/releases)
+[![Release build](https://img.shields.io/github/actions/workflow/status/Deliberate-Machines/reviewer/release.yml?branch=main&style=flat-square&label=build)](https://github.com/Deliberate-Machines/reviewer/actions/workflows/release.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-111?style=flat-square)](CONTRIBUTING.md)
 
-[Website](https://reviewer.sh) · [Docs](https://reviewer.sh/docs) · [Changelog](https://reviewer.sh/changelog) · [Report a bug](https://github.com/Darna-Digital/reviewer/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/Darna-Digital/reviewer/issues/new?template=feature_request.yml)
+[Website](https://reviewer.sh) · [Docs](https://reviewer.sh/docs) · [Changelog](https://reviewer.sh/changelog) · [Report a bug](https://github.com/Deliberate-Machines/reviewer/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/Deliberate-Machines/reviewer/issues/new?template=feature_request.yml)
 
 </div>
 
@@ -68,7 +68,7 @@ Both apps share the same comments, so you can use either or both.
 **The Mac app**
 
 1. Download the latest `Reviewer-<version>-arm64.dmg` from
-   [Releases](https://github.com/Darna-Digital/reviewer/releases/latest) or
+   [Releases](https://github.com/Deliberate-Machines/reviewer/releases/latest) or
    [reviewer.sh/download](https://reviewer.sh/download).
 2. Open the disk image and drag **Reviewer** into **Applications**.
 
@@ -95,7 +95,7 @@ It reads the repository's comments from Reviewer's local API server, implements
 them and resolves them one by one.
 
 ```bash
-npx skills add Darna-Digital/reviewer --skill resolve-reviewer-comments
+npx skills add Deliberate-Machines/reviewer --skill resolve-reviewer-comments
 ```
 
 Then, with Reviewer running, ask the agent to "resolve my reviewer comments".
@@ -207,5 +207,5 @@ Reviewer is released under the [MIT License](LICENSE).
 
 <div align="center">
 <br>
-<sub>Made by <a href="https://darnadigital.com">Darna Digital</a>.</sub>
+<sub>Made by <a href="https://deliberatemachines.com">Deliberate Machines</a>.</sub>
 </div>

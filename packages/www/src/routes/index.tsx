@@ -39,8 +39,8 @@ const STRUCTURED_DATA = {
   sameAs: [REPO_URL],
   publisher: {
     "@type": "Organization",
-    name: "Darna Digital",
-    url: "https://darnadigital.com",
+    name: "Deliberate Machines",
+    url: "https://deliberatemachines.com",
   },
 };
 

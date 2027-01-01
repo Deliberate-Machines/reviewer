@@ -7,10 +7,10 @@ By taking part you agree to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Reporting bugs and requesting features
 
-- Search [existing issues](https://github.com/Darna-Digital/reviewer/issues)
+- Search [existing issues](https://github.com/Deliberate-Machines/reviewer/issues)
   first — someone may have reported it already.
-- Open a [bug report](https://github.com/Darna-Digital/reviewer/issues/new?template=bug_report.yml)
-  or a [feature request](https://github.com/Darna-Digital/reviewer/issues/new?template=feature_request.yml)
+- Open a [bug report](https://github.com/Deliberate-Machines/reviewer/issues/new?template=bug_report.yml)
+  or a [feature request](https://github.com/Deliberate-Machines/reviewer/issues/new?template=feature_request.yml)
   using the templates. For bugs, include your Reviewer version (**Reviewer →
   About Reviewer**), your macOS version and the steps that reproduce it.
 - Found a security issue? Don't open a public issue — follow

@@ -154,7 +154,7 @@ REVIEWER_RELEASE_URL=file:///tmp/release REVIEWER_HOME=/tmp/reviewer-home sh pac
 
 ## Secrets
 
-Set in **Settings → Secrets and variables → Actions** of `Darna-Digital/reviewer`:
+Set in **Settings → Secrets and variables → Actions** of `Deliberate-Machines/reviewer`:
 
 | Secret                       | What                                                |
 | ---------------------------- | --------------------------------------------------- |

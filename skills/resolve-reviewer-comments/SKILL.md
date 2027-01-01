@@ -5,7 +5,7 @@ description: Fetch the inline review comments left in the Reviewer Mac app (revi
 
 # Resolve Reviewer comments
 
-[Reviewer](https://github.com/Darna-Digital/reviewer) is a Mac app for reviewing
+[Reviewer](https://github.com/Deliberate-Machines/reviewer) is a Mac app for reviewing
 code. Its user leaves inline comments on lines of the working tree, of a commit,
 of a commit range or of the diff against another branch. Those comments are the
 instructions for this task: implement each one, then resolve it so Reviewer

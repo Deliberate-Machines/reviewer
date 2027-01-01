@@ -479,11 +479,11 @@ function AboutPage() {
                   &amp;{" "}
                   <a
                     className={LINK}
-                    href="https://darnadigital.com"
+                    href="https://deliberatemachines.com"
                     rel="noreferrer"
                     target="_blank"
                   >
-                    darnadigital.com
+                    deliberatemachines.com
                   </a>
                 </span>
               </div>

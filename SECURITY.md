@@ -10,7 +10,7 @@ itself, so make sure you're on the newest version before reporting.
 Please **do not** open a public issue for security problems.
 
 Report it privately through
-[GitHub's vulnerability reporting](https://github.com/Darna-Digital/reviewer/security/advisories/new)
+[GitHub's vulnerability reporting](https://github.com/Deliberate-Machines/reviewer/security/advisories/new)
 instead. Include:
 
 - what the issue is and what an attacker could do with it,
