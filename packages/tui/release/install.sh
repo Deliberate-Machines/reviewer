@@ -28,7 +28,7 @@
 # Reviewer's data, shared with the Mac app.
 set -eu
 
-REPO="Darna-Digital/reviewer"
+REPO="Deliberate-Machines/reviewer"
 home="${REVIEWER_HOME:-$HOME/.reviewer}"
 version=""
 modify_path=1

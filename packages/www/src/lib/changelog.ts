@@ -12,7 +12,7 @@ const SOURCE = `${REPO_URL.replace("github.com", "raw.githubusercontent.com")}/m
 const FRESH_FOR_MS = 5 * 60 * 1000;
 /** Each release's publish time, from GitHub; the notes give only the day. */
 const RELEASES_API =
-  "https://api.github.com/repos/Darna-Digital/reviewer/releases?per_page=100";
+  "https://api.github.com/repos/Deliberate-Machines/reviewer/releases?per_page=100";
 // GitHub allows 60 unauthenticated requests an hour, as for the star count.
 const TIMES_FRESH_FOR_MS = 30 * 60 * 1000;
 

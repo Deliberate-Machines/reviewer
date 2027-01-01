@@ -1,6 +1,6 @@
 import { createServerFn } from "@tanstack/react-start";
 
-const API = "https://api.github.com/repos/Darna-Digital/reviewer";
+const API = "https://api.github.com/repos/Deliberate-Machines/reviewer";
 const FRESH_FOR_MS = 30 * 60 * 1000;
 
 // Kept per Worker isolate; GitHub allows 60 unauthenticated requests an hour.

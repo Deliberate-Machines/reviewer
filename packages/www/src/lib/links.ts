@@ -2,7 +2,7 @@ import { version } from "../../../../package.json";
 
 export const SITE_URL = "https://reviewer.sh";
 
-export const REPO_URL = "https://github.com/Darna-Digital/reviewer";
+export const REPO_URL = "https://github.com/Deliberate-Machines/reviewer";
 
 export const RELEASES_URL = `${REPO_URL}/releases`;
 

@@ -272,7 +272,7 @@ function GitHubStars() {
       aria-label={
         stars === null
           ? "Reviewer on GitHub"
-          : `${stars.toLocaleString("en-US")} GitHub stars on Darna-Digital/reviewer`
+          : `${stars.toLocaleString("en-US")} GitHub stars on Deliberate-Machines/reviewer`
       }
       className={cn(NAV_LINK, "tabular-nums max-sm:hidden")}
       href={REPO_URL}

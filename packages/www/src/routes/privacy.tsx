@@ -200,18 +200,18 @@ function PrivacyPage() {
             Reviewer is made by{" "}
             <a
               className="underline underline-offset-2"
-              href="https://darnadigital.com"
+              href="https://deliberatemachines.com"
               rel="noopener noreferrer"
               target="_blank"
             >
-              Darna Digital
+              Deliberate Machines
             </a>
             . To ask about your data or to be taken off the waitlist, email{" "}
             <a
               className="underline underline-offset-2"
-              href="mailto:rutenis@darnadigital.com"
+              href="mailto:rutenis@deliberatemachines.com"
             >
-              rutenis@darnadigital.com
+              rutenis@deliberatemachines.com
             </a>
             .
           </p>

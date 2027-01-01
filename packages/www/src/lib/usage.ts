@@ -15,7 +15,7 @@
 //   blob1 app · blob2 local day · blob3 version · blob4 os · blob5 country
 //   blob6 install month · double1 first this week · double2 first this
 //   month · double3 new install
-const RELEASES_URL = "https://github.com/Darna-Digital/reviewer/releases";
+const RELEASES_URL = "https://github.com/Deliberate-Machines/reviewer/releases";
 
 export type App = "mac" | "tui";
 

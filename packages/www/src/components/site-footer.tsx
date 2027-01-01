@@ -105,7 +105,7 @@ export function SiteFooter() {
         </div>
 
         <p className="mt-12 text-sm text-neutral-400 sm:mt-20 dark:text-neutral-500">
-          © {new Date().getFullYear()} Darna Digital
+          © {new Date().getFullYear()} Deliberate Machines
         </p>
 
         <BlockWordmark className="mt-6 text-neutral-200 sm:mt-10 dark:text-neutral-800" />
