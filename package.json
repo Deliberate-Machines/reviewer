@@ -7,12 +7,12 @@
   "homepage": "https://reviewer.sh",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Darna-Digital/reviewer.git"
+    "url": "git+https://github.com/Deliberate-Machines/reviewer.git"
   },
   "bugs": {
-    "url": "https://github.com/Darna-Digital/reviewer/issues"
+    "url": "https://github.com/Deliberate-Machines/reviewer/issues"
   },
-  "author": "Darna Digital (https://darnadigital.com)",
+  "author": "Deliberate Machines (https://deliberatemachines.com)",
   "scripts": {
     "dev": "pnpm --parallel --filter @reviewer/embedded-server --filter spa dev",
     "dev:www": "pnpm --filter www dev",

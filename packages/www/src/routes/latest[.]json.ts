@@ -12,7 +12,7 @@ import { createFileRoute } from "@tanstack/react-router";
 
 import { version } from "../../../../package.json";
 
-const RELEASES_URL = "https://github.com/Darna-Digital/reviewer/releases";
+const RELEASES_URL = "https://github.com/Deliberate-Machines/reviewer/releases";
 
 export const Route = createFileRoute("/latest.json")({
   server: {

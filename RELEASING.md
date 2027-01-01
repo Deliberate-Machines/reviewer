@@ -104,7 +104,7 @@ steps.
   (see `ServerLauncher`). Bumping that version is how the server's runtime
   gets security fixes.
 - In-place updates through [Sparkle](https://sparkle-project.org). The app
-  reads `https://github.com/Darna-Digital/reviewer/releases/latest/download/appcast.xml`
+  reads `https://github.com/Deliberate-Machines/reviewer/releases/latest/download/appcast.xml`
   (Info.plist's `SUFeedURL`) every six hours and on "Check for updates…" in
   the app menu. When it names a newer version, Sparkle's window offers
   **Install Update**: it downloads the disk image, checks it against

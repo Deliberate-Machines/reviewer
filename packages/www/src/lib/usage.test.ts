@@ -119,7 +119,7 @@ describe("usageResponse", () => {
     const response = usageResponse(check({}), "mac", "appcast.xml", dataset());
     expect(response.status).toBe(302);
     expect(response.headers.get("Location")).toBe(
-      "https://github.com/Darna-Digital/reviewer/releases/latest/download/appcast.xml"
+      "https://github.com/Deliberate-Machines/reviewer/releases/latest/download/appcast.xml"
     );
     expect(response.headers.get("Cache-Control")).toBe("no-store");
   });

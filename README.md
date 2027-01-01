@@ -141,7 +141,7 @@ then only as daily totals in Cloudflare D1. The code is
 Development builds never count. The full policy, including the
 website, is at [reviewer.sh/privacy](https://reviewer.sh/privacy). Questions
 about your data go to
-[rutenis@darnadigital.com](mailto:rutenis@darnadigital.com).
+[rutenis@deliberatemachines.com](mailto:rutenis@deliberatemachines.com).
 
 ## Development
 

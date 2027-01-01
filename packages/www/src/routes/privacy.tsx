@@ -209,9 +209,9 @@ function PrivacyPage() {
             . To ask about your data or to be taken off the waitlist, email{" "}
             <a
               className="underline underline-offset-2"
-              href="mailto:rutenis@darnadigital.com"
+              href="mailto:rutenis@deliberatemachines.com"
             >
-              rutenis@darnadigital.com
+              rutenis@deliberatemachines.com
             </a>
             .
           </p>

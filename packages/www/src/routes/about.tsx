@@ -99,7 +99,7 @@ const CHIPS: Record<
   Codex: { icon: <CodexIcon className={ICON} /> },
   "told me": {
     icon: <Mail className={ICON} />,
-    href: "mailto:rutenis@darnadigital.com",
+    href: "mailto:rutenis@deliberatemachines.com",
   },
 };
 
@@ -249,7 +249,7 @@ const NOTES: Record<
   },
   "told me": {
     title: "Tell me",
-    body: "Email rutenis@darnadigital.com. Feedback, bug reports and questions are all welcome.",
+    body: "Email rutenis@deliberatemachines.com. Feedback, bug reports and questions are all welcome.",
     art: (
       <Target>
         <Mail className={NOTE_ICON} />
